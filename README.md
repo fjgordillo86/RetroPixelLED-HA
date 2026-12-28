@@ -1,7 +1,7 @@
 # Retro Pixel LED Lite para Home Assistant
 
 ## Instalación
-1. Sube este contenido a un repositorio de GitHub.
+1. https://github.com/fjgordillo86/RetroPixelLED-HA
 2. HACS → menú ⋮ → Repositorios personalizados → URL, tipo *Integración*.
 3. Descarga, reinicia Home Assistant y añade la integración (se detecta por mDNS o indicando la IP).
 
