@@ -65,12 +65,13 @@ class PanelLight(RetroPixelEntity, LightEntity):
 
     async def async_show_sign(self, name, mode):
         await self.coordinator.api.command("/rotulo", {"f": name, "mode": mode})
+        await self.coordinator.refresh_all()
 
     async def async_stop(self):
-        if self.status.get("textoActivo"):
+        if self.status.get("textEnable"):
             await self.coordinator.api.post("/texto", {"cmd": "STOP"})
         await self.coordinator.api.command("/rotulo", {"stop": "1"})
-        await self.coordinator.async_request_refresh()
+        await self.coordinator.refresh_all()
 
     async def async_set_clock_color(self, color):
         await self.coordinator.api.control(clockColorHex=_hex(color))
