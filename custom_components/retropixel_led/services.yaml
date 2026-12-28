@@ -1,0 +1,149 @@
+{
+  "send_text": {
+    "name": "Enviar texto",
+    "target": {
+      "entity": {
+        "integration": "retropixel_led",
+        "domain": "light"
+      }
+    },
+    "fields": {
+      "text": {
+        "name": "Texto",
+        "required": true,
+        "selector": {
+          "text": {}
+        }
+      },
+      "color": {
+        "name": "Color",
+        "required": false,
+        "selector": {
+          "color_rgb": {}
+        }
+      },
+      "speed": {
+        "name": "Retardo de scroll (ms)",
+        "required": false,
+        "selector": {
+          "number": {
+            "min": 5,
+            "max": 200
+          }
+        },
+        "default": 30
+      },
+      "font": {
+        "name": "Fuente",
+        "required": false,
+        "selector": {
+          "select": {
+            "options": [
+              "light",
+              "regular",
+              "semibold",
+              "bold"
+            ]
+          }
+        },
+        "default": "bold"
+      },
+      "effect": {
+        "name": "Efecto",
+        "required": false,
+        "selector": {
+          "select": {
+            "options": [
+              "scroll",
+              "rise",
+              "letters",
+              "fade",
+              "rain"
+            ]
+          }
+        },
+        "default": "scroll"
+      },
+      "pause": {
+        "name": "Pausa (ms)",
+        "required": false,
+        "selector": {
+          "number": {
+            "min": 500,
+            "max": 30000
+          }
+        },
+        "default": 3000
+      },
+      "size": {
+        "name": "Tamaño (1 normal, 2 grande)",
+        "required": false,
+        "selector": {
+          "number": {
+            "min": 1,
+            "max": 2
+          }
+        }
+      }
+    }
+  },
+  "show_sign": {
+    "name": "Mostrar rótulo",
+    "target": {
+      "entity": {
+        "integration": "retropixel_led",
+        "domain": "light"
+      }
+    },
+    "fields": {
+      "name": {
+        "name": "Nombre",
+        "required": true,
+        "selector": {
+          "text": {}
+        }
+      },
+      "mode": {
+        "name": "Efecto",
+        "required": false,
+        "selector": {
+          "select": {
+            "options": [
+              "2d",
+              "spin360",
+              "gimbal"
+            ]
+          }
+        },
+        "default": "2d"
+      }
+    }
+  },
+  "stop": {
+    "name": "Parar texto o rótulo",
+    "target": {
+      "entity": {
+        "integration": "retropixel_led",
+        "domain": "light"
+      }
+    }
+  },
+  "set_clock_color": {
+    "name": "Color del reloj",
+    "target": {
+      "entity": {
+        "integration": "retropixel_led",
+        "domain": "light"
+      }
+    },
+    "fields": {
+      "color": {
+        "name": "Color",
+        "required": true,
+        "selector": {
+          "color_rgb": {}
+        }
+      }
+    }
+  }
+}
