@@ -1,0 +1,13 @@
+{
+  "domain": "retropixel_led",
+  "name": "Retro Pixel LED Lite",
+  "codeowners": ["@fjgordillo86"],
+  "config_flow": true,
+  "documentation": "https://github.com/fjgordillo86/RetroPixelLED-Lite",
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/fjgordillo86/RetroPixelLED-Lite/issues",
+  "requirements": [],
+  "version": "0.1.0",
+  "zeroconf": [{ "type": "_http._tcp.local.", "name": "retropixel*" }]
+}
