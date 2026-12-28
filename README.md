@@ -2,7 +2,7 @@
 
 ## Instalación
 1. Marketplace → Añadir desde un enlace → https://github.com/fjgordillo86/RetroPixelLED-HA
-2. En Buscar → Retro Pixel LED Lite e instralamos.
+2. En Buscar → Retro Pixel LED Lite → Instalar.
 3. Se detecta por mDNS o indicando la IP.
 
 El panel necesita el WiFi activo y permanente (Texto y Configuración APP activados).
